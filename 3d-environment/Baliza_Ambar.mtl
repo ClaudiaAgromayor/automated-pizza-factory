@@ -1,0 +1,156 @@
+newmtl losaA
+Ka 0.93 0.91 0.86
+Kd 0.93 0.91 0.86
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl losaB
+Ka 0.8 0.78 0.73
+Kd 0.8 0.78 0.73
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl azulejo
+Ka 0.96 0.96 0.94
+Kd 0.96 0.96 0.94
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl rojo
+Ka 0.78 0.1 0.1
+Kd 0.78 0.1 0.1
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl verde
+Ka 0.1 0.5 0.22
+Kd 0.1 0.5 0.22
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl acero
+Ka 0.74 0.76 0.79
+Kd 0.74 0.76 0.79
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl acero2
+Ka 0.5 0.52 0.55
+Kd 0.5 0.52 0.55
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl negro
+Ka 0.1 0.1 0.11
+Kd 0.1 0.1 0.11
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl goma
+Ka 0.16 0.17 0.19
+Kd 0.16 0.17 0.19
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl amarillo
+Ka 0.96 0.76 0.06
+Kd 0.96 0.76 0.06
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl carton
+Ka 0.78 0.62 0.42
+Kd 0.78 0.62 0.42
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl carton2
+Ka 0.68 0.52 0.33
+Kd 0.68 0.52 0.33
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl ladrillo
+Ka 0.62 0.25 0.16
+Kd 0.62 0.25 0.16
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl fuego
+Ka 1 0.48 0.08
+Kd 1 0.48 0.08
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl blanco
+Ka 0.97 0.97 0.97
+Kd 0.97 0.97 0.97
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl azul
+Ka 0.12 0.35 0.65
+Kd 0.12 0.35 0.65
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl madera
+Ka 0.55 0.36 0.18
+Kd 0.55 0.36 0.18
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl hoja
+Ka 0.16 0.45 0.16
+Kd 0.16 0.45 0.16
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl pantalla
+Ka 0.15 0.75 0.85
+Kd 0.15 0.75 0.85
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl crema
+Ka 0.95 0.88 0.72
+Kd 0.95 0.88 0.72
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl verdeOsc
+Ka 0.06 0.22 0.09
+Kd 0.06 0.22 0.09
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl ambarOsc
+Ka 0.33 0.24 0.04
+Kd 0.33 0.24 0.04
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl rojoOsc
+Ka 0.3 0.06 0.06
+Kd 0.3 0.06 0.06
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl verdeOn
+Ka 0.25 1 0.3
+Kd 0.25 1 0.3
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl ambarOn
+Ka 1 0.72 0.05
+Kd 1 0.72 0.05
+Ks 0.1 0.1 0.1
+Ns 10
+d 1
+newmtl rojoOn
+Ka 1 0.12 0.12
+Kd 1 0.12 0.12
+Ks 0.1 0.1 0.1
+Ns 10
+d 1

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SystemProperties>
+  <SystemName>R2_Encajado</SystemName>
+  <SerialNo>VIRTUAL_CONTROLLER</SerialNo>
+  <UsedMedia>
+    <Media path="C:/Users/clauu/AppData/Local/ABB/RobotWare/RobotOS_18.1.0" name="RobotOS" version="18.1.0+48" versionName="18.1.0"/>
+    <Media path="C:/Users/clauu/AppData/Local/ABB/RobotWare/RobotControl_7.21.0" name="RobotControl" version="7.21.0+229" versionName="7.21.0"/>
+    <Media path="C:/Users/clauu/AppData/Local/ABB/RobotWare/FlexPendant/Apps_1.22.0" name="FlexPendantSoftwareUpdate" version="1.22.0+452" versionName="1.22.0"/>
+    <Media path="C:/Users/clauu/AppData/Local/ABB/RobotWare/Robots_1.21.0" name="Robots" version="1.21.0+42" versionName="1.21.0"/>
+    <Media path="C:/Users/clauu/AppData/Local/ABB/RobotWare/Wizard_1.7.3" name="Wizard" version="1.7.3" versionName="1.7.3"/>
+  </UsedMedia>
+  <ControlModule>
+    <Option descr="RobotControl Base"/>
+    <Option descr="English"/>
+    <Option descr="3120-1 FlexPendant Limited App Package"/>
+    <Option descr="3120-2 FlexPendant Essential App Package"/>
+    <Option descr="3151-1 FlexPendant Program Package"/>
+    <Option descr="3020-2 PROFINET Device"/>
+    <Option descr="3043-3 SafeMove Collaborative"/>
+    <Option descr="3023-2 PROFIsafe Device"/>
+  </ControlModule>
+  <DriveModule>
+    <Name>Robot1</Name>
+    <Option descr="Motor Commutation"/>
+    <Option descr="Service Info System"/>
+    <Option descr="System without axis computer"/>
+    <Option descr="Main computer M28.01"/>
+    <Option descr="C30"/>
+    <Option descr="B3"/>
+    <Option descr="Axis Calibration"/>
+    <Option descr="C30 Type A"/>
+  </DriveModule>
+  <AdditionalOption>
+    <Name>FlexPendantSoftwareUpdate</Name>
+    <Option descr="FlexPendant App Package"/>
+  </AdditionalOption>
+  <AdditionalOption>
+    <Name>Robots</Name>
+    <Option descr="Robots Base"/>
+    <Option descr="CRB 1100-4/0.58"/>
+  </AdditionalOption>
+  <AdditionalOption>
+    <Name>Wizard</Name>
+    <Option descr="Wizard"/>
+  </AdditionalOption>
+</SystemProperties>
